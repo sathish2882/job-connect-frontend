@@ -21,11 +21,13 @@ export default function Login() {
 
     if (!response.ok) {
       setError(data.message || "Invalid email or password");
-      return;  
+      return;
     }
 
-    // Save token
     localStorage.setItem("token", data.token);
+
+    // Save role (VERY IMPORTANT FOR PROTECTED ROUTES)
+    localStorage.setItem("role", data.role);
 
     alert("Login successful!");
 

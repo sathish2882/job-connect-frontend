@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 
 export default function Apply() {
-  const { id: jobId } = useParams(); // route param: /apply/:id
+  const {jobId } = useParams(); // route param: /apply/:id
   const navigate = useNavigate();
 
   const [job, setJob] = useState(null);

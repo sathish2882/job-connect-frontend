@@ -51,7 +51,7 @@ export default function EditJob() {
 
     if (res.ok) {
       alert("Job updated successfully!");
-      navigate("/recruiter");
+      navigate("/recruiter-dashboard");
     } else {
       setMessage(data.message || "Failed to update job");
     }
